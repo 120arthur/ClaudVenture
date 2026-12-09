@@ -38,6 +38,7 @@ Before writing `if (x == null)`, `x?.`, `??` or a silent fallback, ask: can this
 - Do **not** check: a required `[SerializeField]` wired in the Inspector; a `[RequireComponent]`/`GetComponent` guaranteed by the prefab hierarchy; a field initialized in `Awake`/constructor before any use.
 - Do check: an argument from outside (public parameter, external API return); a Unity reference that can be destroyed at runtime (`Destroy`, scene unload).
 - Never use `?.` or `??` on Unity objects: they bypass Unity's overloaded null check.
+- Do not null-check `Keyboard.current` or `Mouse.current` in gameplay input code; the Input System provides them in a normal Play Mode session.
 
 ## Inspector validation
 
