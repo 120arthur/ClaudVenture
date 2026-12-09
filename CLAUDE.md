@@ -17,7 +17,7 @@ Projeto Unity. Confira a versão do Editor em `ProjectSettings/ProjectVersion.tx
 
 ## Fluxo de trabalho
 
-Para features grandes, use as skills nesta ordem: `clarify-requirements` → `research-codebase` → `create-plan` → `implement-plan` → `project-code-review` → `learn`. Correções pequenas e bem definidas dispensam esse fluxo.
+Para features grandes, use as skills nesta ordem: `research-codebase` → `clarify-requirements` → `create-plan` → `implement-plan` → `project-code-review` → `learn`. Correções pequenas e bem definidas dispensam esse fluxo.
 
 Skills de apoio: `keep-it-simple`, `reason-deeply` e `folder-architecture`. Para ver todas as skills e quando usar cada uma, use `skills-help`.
 
