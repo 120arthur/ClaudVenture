@@ -23,6 +23,12 @@ Third-person character built from `Mannequin_Medium`. Code lives in `Assets/_Pro
 - The two look controllers reference the project's `Look` action. **`Cancel Delta Time` must stay on** for mouse delta: with it off, rotation is scaled by `deltaTime` and becomes nearly imperceptible.
 - The camera Transform is assigned on the scene instance of the player (scene override), because the prefab cannot reference scene objects.
 
+## Scene interaction
+
+- The root of `PF_MediumDummy_Player.prefab` is tagged `Player`. Scene triggers (for example `CoinPickup`) filter on that tag, so it must stay.
+- `CharacterController` fires `OnTriggerEnter` on trigger colliders without a Rigidbody on the Player.
+- Pickups are self-contained prefabs (trigger collider plus a script); the Player scripts know nothing about them.
+
 ## Gotchas
 
 - The mannequin is about 2.2 m tall (not 1.8-2.0), so the capsule is 2.2 m high, radius 0.4, center 1.1.
